@@ -1,6 +1,6 @@
 # Engineered AI Framework for Multi-Story Construction (Levels 0–4)
 
-> **Source Basis:** This framework accompanies the 23-slide technical seminar deck in [`slides/`](../../slides/) and the runnable reference implementation in [`demo/`](../../demo/).
+> **Source Basis:** This framework accompanies the 35-slide technical seminar deck in [`slides/`](../../slides/) and the runnable reference implementation in [`demo/`](../../demo/).
 
 ---
 
@@ -46,7 +46,20 @@ Civil engineering is a **high-liability, life-safety, deterministic** domain. Wh
 
 ---
 
-## 4. Reference Case Study: "Skyline Enclave" (14F + 2B RCC Complex)
+## 4. Human vs. AI Responsibility & Evaluation (Eval) Matrix
+
+Civil construction is a **mission-critical, life-safety discipline**—AI must never be mistaken for an autonomous replacement for engineering judgment. Across Levels 1–4, **Evaluation (Eval) is strictly a human responsibility**:
+
+| Level | What AI Is Expected to Do | What the Human Engineer Owns | Human Eval Responsibility (Plain Language) |
+|:---|:---|:---|:---|
+| **Level 1 (RAG)** | Search IS/NBC/Geotech PDFs, cite clauses, abstain when data is missing | Curate current codes, verify printed standards, supply site loads/SBC | Test AI on 100 real code & tender questions with known answers; verify **0 fabricated clauses** |
+| **Level 2 (Tools)** | Parse IFC4 offsets, run Python shear/BBS/CPM scripts, pull ERP rates | Approve formulas, cross-check against `ETABS`/`STAAD`, own procurement | Run AI takeoffs on 5–10 completed projects; verify **<= 1.5% BOQ variance** vs. certified bills |
+| **Level 3 (Agents)** | Simulate Structural/MEP/QS trade-offs, structure DPRs to EVM, flag photo defects | Chair site meetings, physically inspect rebar/pours, manage contractors | Grade whether AI compromises & cold-joint alerts match Senior PM judgment (**>= 96% clash recall**) |
+| **Level 4 (Guardrails)** | Block illegal rebar/clearances, run regression checks, assemble audit dossiers | Define safety thresholds, update tests for code revisions, stamp `GFC` | Own the "cube test" regression suite before any model/prompt update; retain **100% PE liability** |
+
+---
+
+## 5. Reference Case Study: "Skyline Enclave" (14F + 2B RCC Complex)
 - **Scale:** 2,40,000 sq.ft BUA, 3 Towers, Seismic Zone III (`IS 1893:2016`), SBC = 280 kN/m² @ 6.0m (`BH-02`).
 - **Materials & Formwork:** M40 (columns/transfer), M30 (slabs), Fe550D TMT, Aluminum Formwork (7-day typical floor cycle).
 - **Critical Bottleneck:** Level 1 podium transfer zone where 8 upper columns are offset **1.60m** from the basement grid ($P = 8,400\text{ kN} \Rightarrow M = 13,440\text{ kNm}$), intersecting an **800×500mm HVAC trunk** above a **2.40m** municipal basement drive-aisle clearance.

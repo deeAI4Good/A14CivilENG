@@ -24,10 +24,13 @@ Instead of relying on one-off prompts, this repository lays out a practical, **5
 3. **Simulate Your Project Team & Keep Site Memory (Multi-Agent + Memory):** Construction projects span years and involve competing priorities. We split the AI into specialist roles—Structural, MEP, Quantity Surveying (QS), and Site PM—backed by a shared project memory of daily pour logs, concrete cube tests, and drawing topology, so conflicts (like an HVAC duct clashing with a podium transfer beam) are resolved *before* concrete is poured.
 4. **Enforce Hard Safety Guardrails & Historical Testing (Evals & PE Sign-Off):** Before trusting any output, strict programmatic rules block non-standard rebar sizes or unsafe clearances, automated benchmarks test the system against completed past projects, and a **licensed Professional Engineer (PE) must review and sign off** before any drawing is marked *Good For Construction (GFC)*.
 
+> **Setting Right Expectations — Human Responsibility & Evaluation (Eval):**  
+> Civil engineering is **mission-critical and life-threatening**. AI **never** replaces the civil engineer, site supervisor, or licensed PE. Across Levels 1–4, **Evaluation (Eval) is 100% a human responsibility**: just as we test concrete cubes at 7 and 28 days before trusting a slab, human engineers define the gold-standard test cases, grade the AI against completed projects and manual `ETABS`/`STAAD` checks, inspect the physical site, and hold sole legal authority to sign off GFC drawings.
+
 **Want to dive deeper?**
 - Read the complete technical breakdown in **[`docs/framework/AI_ENGINEERING_FRAMEWORK.md`](docs/framework/AI_ENGINEERING_FRAMEWORK.md)**
 - Review the 90-day rollout plan for builders and PMCs in **[`docs/proposal/SKYLINE_ENCLAVE_PROPOSAL.md`](docs/proposal/SKYLINE_ENCLAVE_PROPOSAL.md)**
-- Browse the full 23-slide seminar deck in **[`slides/`](slides/)** or run the working code in **[`demo/`](demo/)**
+- Browse the full 35-slide seminar deck in **[`slides/`](slides/)** or run the working code in **[`demo/`](demo/)**
 
 ---
 
@@ -38,7 +41,7 @@ A14CivilENG/
 ├── README.md                                  # Overview, objective, attributions, license & quickstart
 ├── DISCLAIMER.md                              # Engineering liability notice, no-warranty & PE boundary
 ├── LICENSE                                    # Dual License: CC BY 4.0 (docs/slides) + MIT (demo code)
-├── slides/                                    # 23-Slide Executive Technical Seminar Deck
+├── slides/                                    # 35-Slide Executive Technical Seminar Deck
 │   ├── Engineered_AI_Civil_Engineering_Seminar.pdf
 │   └── Engineered_AI_Civil_Engineering_Seminar.pptx
 ├── docs/
@@ -73,7 +76,7 @@ Walks through the **"Skyline Enclave"** case study (**14-story + 2-basement RCC 
 A pragmatic **90-day phased rollout** for builders, PMCs, and structural firms, gated by pre-deployment regression Evals ($\ge 96\%$ GFC clash recall, $\pm 1.5\%$ BOQ variance against certified bills) and a mandatory human PE signature gate.
 
 ### C. Seminar Slides ([`slides/`](slides/))
-Full 23-slide executive presentation available in both [PDF](slides/Engineered_AI_Civil_Engineering_Seminar.pdf) and [PPTX](slides/Engineered_AI_Civil_Engineering_Seminar.pptx) formats.
+Full 35-slide executive presentation available in both [PDF](slides/Engineered_AI_Civil_Engineering_Seminar.pdf) and [PPTX](slides/Engineered_AI_Civil_Engineering_Seminar.pptx) formats.
 
 ---
 
