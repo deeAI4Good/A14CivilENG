@@ -5,19 +5,33 @@
 
 ---
 
-## 1. Objective
+## 1. Why Single-Shot Prompting Fails in Civil Engineering
 
-Civil engineers, structural consultants, and real estate builders rightly dismissed single-shot chatbots ("ChatGPT 1.0") because raw language models hallucinate structural math, invent building code clauses, and lack awareness of 3D geometry or site state.
+Civil engineering and multi-story construction is a **serious, life-safety, high-liability business**. Unlike writing marketing copy or drafting a quick email, an error in a transfer beam, a missed MEP clash in a basement driveway, or a miscalculated Bar Bending Schedule (BBS) carries real physical, financial, and legal consequences.
 
-**The objective of `A14CivilENG`** is to demonstrate—from first principles—how modern AI transitions from an unreliable chatbot into an **Engineered AI System** wrapped in:
-1. **Domain RAG** grounded in statutory codes (`IS 456:2000`, `IS 1893:2016`, `IS 1200`, `IS 2502`, `NBC 2016`) and geotechnical reports.
-2. **Deterministic Tool Harnesses** (`IfcOpenShell` BIM parsing, Python/`OpenSeesPy` math sandboxes, ERP rate APIs)—ensuring **zero arithmetic in neural weights**.
-3. **4-Tier Agentic Memory & Multi-Agent Collaboration** (Structural vs. MEP vs. QS vs. Site PM) across the 24-month construction lifecycle.
-4. **Production Guardrails, Regression Evals & Human PE Sign-Off Gates**.
+Many experienced civil engineers, structural consultants, and builders tried typing a quick question into a standard AI chatbot—asking for a slab thickness, a Bill of Quantities (BOQ), or a building code check—and rightly walked away unimpressed. A raw language model does not understand physics, cannot read CAD/BIM geometry, has no memory of yesterday's concrete pour on site, and blends building codes from different countries out of memory. **Single-shot prompting will never work for real construction delivery.**
+
+Using AI responsibly in construction requires a **well-thought-out engineering strategy**—treating the AI model not as an all-knowing oracle, but as a reasoning coordinator wrapped inside real engineering infrastructure.
 
 ---
 
-## 2. Repository Structure & Logical Flow
+## 2. Our Approach: The Framework in Plain Language
+
+Instead of relying on one-off prompts, this repository lays out a practical, **5-level progression framework** that mirrors how a real engineering office operates:
+
+1. **Ground the AI in Your Real Standards (Domain RAG):** Before the AI answers anything, we connect it to your actual statutory codes (`IS 456:2000`, `IS 1893:2016`, `IS 1200`, `IS 2502`, `NBC 2016`), borehole/geotechnical reports, and tender specifications—and instruct it to say *"insufficient data"* rather than guess.
+2. **Give the AI Real Calculators & Drawings (Deterministic Tool Harness):** An AI language model must **never** do structural math in its head. We wire it to deterministic tools—OpenBIM (`IFC`) parsers to read exact 3D column/slab coordinates, Python math sandboxes to compute moments, shear, BBS cutting lengths, and Critical Path Method (CPM) schedules, and ERP databases for live material rates.
+3. **Simulate Your Project Team & Keep Site Memory (Multi-Agent + Memory):** Construction projects span years and involve competing priorities. We split the AI into specialist roles—Structural, MEP, Quantity Surveying (QS), and Site PM—backed by a shared project memory of daily pour logs, concrete cube tests, and drawing topology, so conflicts (like an HVAC duct clashing with a podium transfer beam) are resolved *before* concrete is poured.
+4. **Enforce Hard Safety Guardrails & Historical Testing (Evals & PE Sign-Off):** Before trusting any output, strict programmatic rules block non-standard rebar sizes or unsafe clearances, automated benchmarks test the system against completed past projects, and a **licensed Professional Engineer (PE) must review and sign off** before any drawing is marked *Good For Construction (GFC)*.
+
+**Want to dive deeper?**
+- Read the complete technical breakdown in **[`docs/framework/AI_ENGINEERING_FRAMEWORK.md`](docs/framework/AI_ENGINEERING_FRAMEWORK.md)**
+- Review the 90-day rollout plan for builders and PMCs in **[`docs/proposal/SKYLINE_ENCLAVE_PROPOSAL.md`](docs/proposal/SKYLINE_ENCLAVE_PROPOSAL.md)**
+- Browse the full 22-slide seminar deck in **[`slides/`](slides/)** or run the working code in **[`demo/`](demo/)**
+
+---
+
+## 3. Repository Structure & Logical Flow
 
 ```text
 A14CivilENG/
@@ -45,7 +59,7 @@ A14CivilENG/
 
 ---
 
-## 3. Framework & Proposal Summary
+## 4. Framework & Proposal Summary
 
 ### A. Architectural Framework ([`docs/framework/AI_ENGINEERING_FRAMEWORK.md`](docs/framework/AI_ENGINEERING_FRAMEWORK.md))
 Walks through the **"Skyline Enclave"** case study (**14-story + 2-basement RCC residential/commercial complex, 2,40,000 sq.ft BUA, Seismic Zone III**) across **5 lifecycle workflows**:
@@ -63,7 +77,7 @@ Full 22-slide executive presentation available in both [PDF](slides/Engineered_A
 
 ---
 
-## 4. Working Demo (Levels 0 → 4)
+## 5. Working Demo (Levels 0 → 4)
 
 The [`demo/`](demo/) directory provides a self-contained Python 3.9+ reference implementation using only the Python standard library (no paid API keys required).
 
@@ -81,7 +95,7 @@ python3 -m unittest test_demo.py -v
 
 ---
 
-## 5. Third-Party Open-Source Tools & Attributions
+## 6. Third-Party Open-Source Tools & Attributions
 
 > **IMPORTANT:** The external open-source tools recommended in our architecture are **not our code**. They are built and maintained by their respective open-source communities and governed by their own licenses. Full links, licenses, and attributions are documented in [`docs/OPEN_SOURCE_TOOLS.md`](docs/OPEN_SOURCE_TOOLS.md).
 
@@ -94,7 +108,7 @@ Recommended ecosystem tools include:
 
 ---
 
-## 6. License
+## 7. License
 
 - **Documentation, Slides, Framework & Proposal (`docs/`, `slides/`, `README.md`):** Licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**.
 - **Reference Demo Code (`demo/`):** Licensed under the **MIT License**.
