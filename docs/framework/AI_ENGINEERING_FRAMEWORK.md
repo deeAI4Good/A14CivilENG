@@ -1,6 +1,6 @@
 # Engineered AI Framework for Multi-Story Construction (Levels 0–4)
 
-> **Source Basis:** This framework accompanies the 22-slide technical seminar deck in [`slides/`](../../slides/) and the runnable reference implementation in [`demo/`](../../demo/).
+> **Source Basis:** This framework accompanies the 23-slide technical seminar deck in [`slides/`](../../slides/) and the runnable reference implementation in [`demo/`](../../demo/).
 
 ---
 

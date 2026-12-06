@@ -27,7 +27,7 @@ Instead of relying on one-off prompts, this repository lays out a practical, **5
 **Want to dive deeper?**
 - Read the complete technical breakdown in **[`docs/framework/AI_ENGINEERING_FRAMEWORK.md`](docs/framework/AI_ENGINEERING_FRAMEWORK.md)**
 - Review the 90-day rollout plan for builders and PMCs in **[`docs/proposal/SKYLINE_ENCLAVE_PROPOSAL.md`](docs/proposal/SKYLINE_ENCLAVE_PROPOSAL.md)**
-- Browse the full 22-slide seminar deck in **[`slides/`](slides/)** or run the working code in **[`demo/`](demo/)**
+- Browse the full 23-slide seminar deck in **[`slides/`](slides/)** or run the working code in **[`demo/`](demo/)**
 
 ---
 
@@ -38,7 +38,7 @@ A14CivilENG/
 ├── README.md                                  # Overview, objective, attributions, license & quickstart
 ├── DISCLAIMER.md                              # Engineering liability notice, no-warranty & PE boundary
 ├── LICENSE                                    # Dual License: CC BY 4.0 (docs/slides) + MIT (demo code)
-├── slides/                                    # 22-Slide Executive Technical Seminar Deck
+├── slides/                                    # 23-Slide Executive Technical Seminar Deck
 │   ├── Engineered_AI_Civil_Engineering_Seminar.pdf
 │   └── Engineered_AI_Civil_Engineering_Seminar.pptx
 ├── docs/
@@ -73,7 +73,7 @@ Walks through the **"Skyline Enclave"** case study (**14-story + 2-basement RCC 
 A pragmatic **90-day phased rollout** for builders, PMCs, and structural firms, gated by pre-deployment regression Evals ($\ge 96\%$ GFC clash recall, $\pm 1.5\%$ BOQ variance against certified bills) and a mandatory human PE signature gate.
 
 ### C. Seminar Slides ([`slides/`](slides/))
-Full 22-slide executive presentation available in both [PDF](slides/Engineered_AI_Civil_Engineering_Seminar.pdf) and [PPTX](slides/Engineered_AI_Civil_Engineering_Seminar.pptx) formats.
+Full 23-slide executive presentation available in both [PDF](slides/Engineered_AI_Civil_Engineering_Seminar.pdf) and [PPTX](slides/Engineered_AI_Civil_Engineering_Seminar.pptx) formats.
 
 ---
 
